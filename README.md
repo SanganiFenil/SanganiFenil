@@ -7,15 +7,9 @@
 - 📫 How to reach me www.linkedin.com/in/fenil-sangani-bab651240
 <br>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanganifenil)](https://github.com/anuraghazra/github-readme-stats)
-
-<br>
-
 ![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=Sanganifenil)  
 
-<br>
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Sanganifenil&show_icons=true)  
+<br> 
 
 <!-- ![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=Sanganifenil)   -->
 
