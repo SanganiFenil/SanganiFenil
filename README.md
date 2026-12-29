@@ -9,8 +9,6 @@
 
 ![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=Sanganifenil)  
 
-<br> 
-
 <!-- ![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=Sanganifenil)   -->
 
   
