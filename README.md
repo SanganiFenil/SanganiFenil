@@ -4,7 +4,7 @@
 - 👋 Hi, I’m Sangnai Fenil
 - 👀 I’m interested in Shopify development & Web development.
 - 🌱 I’m currently learning shopify store development.
-- 📫 How to reach me https://sanganifenil.blogspot.com/
+- 📫 How to reach me www.linkedin.com/in/fenil-sangani-bab651240
 <br>
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanganifenil)](https://github.com/anuraghazra/github-readme-stats)
